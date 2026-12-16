@@ -1,6 +1,6 @@
 {
   "name": "num-arabic-words",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Convert numbers to words in Arabic, Hindi, French, Persian and Russian — zero dependencies, works in Node, Deno, Bun, browsers and any JS/TS framework",
   "type": "commonjs",
   "main": "./dist/cjs/index.js",
