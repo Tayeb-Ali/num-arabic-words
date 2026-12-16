@@ -82,8 +82,13 @@ describe('locales', () => {
     ['fr', 201, 'deux cent un'],
     ['fr', 1000, 'mille'],
     ['fr', 12345, 'douze mille trois cent quarante-cinq'],
+    ['fr', 80000, 'quatre-vingt mille'],
+    ['fr', 200000, 'deux cent mille'],
+    ['fr', 280000, 'deux cent quatre-vingt mille'],
+    ['fr', 300500, 'trois cent mille cinq cents'],
     ['fr', 1000000, 'un million'],
     ['fr', 1000000000, 'un milliard'],
+    ['fr', 200000000, 'deux cents millions'],
     // Persian
     ['fa', 0, 'صفر'],
     ['fa', 21, 'بیست و یک'],

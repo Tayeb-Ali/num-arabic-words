@@ -63,7 +63,8 @@ function integer(digits: string, feminine: boolean): string {
       parts.push(under1000(v, feminine));
     } else if (i === 1) {
       // mille is invariable, never takes "un"
-      parts.push(v === 1 ? 'mille' : `${under1000(v, false)} mille`);
+      const thousands = under1000(v, false).replace(/\b(cents|vingts)\b/g, (word) => word.slice(0, -1));
+      parts.push(v === 1 ? 'mille' : `${thousands} mille`);
     } else {
       parts.push(v === 1 ? `un ${scale}` : `${under1000(v, false)} ${scale}s`);
     }
